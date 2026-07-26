@@ -1,0 +1,28 @@
+.card{
+    width:420px;
+    margin:40px auto;
+    padding:20px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    background:white;
+}
+
+img{
+    width:180px;
+    border-radius:50%;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#1976d2;
+    color:white;
+}
+
+button:hover{
+    background:#125aa3;
+}

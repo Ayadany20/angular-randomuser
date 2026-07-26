@@ -1,0 +1,42 @@
+<div *ngIf="persona()" class="card">
+
+  <img [src]="persona().picture.large" alt="Foto">
+
+  <h2>
+    {{ persona().name.first }}
+    {{ persona().name.last }}
+  </h2>
+
+  <p>
+    <strong>Fecha de nacimiento:</strong>
+    {{ persona().dob.date | date:'dd/MM/yyyy' }}
+  </p>
+
+  <hr>
+
+  <h3>Dirección</h3>
+
+  <p>
+    {{ persona().location.street.number }}
+    {{ persona().location.street.name }}
+  </p>
+
+  <p>{{ persona().location.city }}</p>
+  <p>{{ persona().location.state }}</p>
+  <p>{{ persona().location.country }}</p>
+
+  <hr>
+
+  <h3>Datos de contacto</h3>
+
+  <p><strong>Email:</strong> {{ persona().email }}</p>
+
+  <p><strong>Teléfono:</strong> {{ persona().phone }}</p>
+
+  <p><strong>Celular:</strong> {{ persona().cell }}</p>
+
+  <button (click)="obtenerPersona()">
+    Generar otra persona
+  </button>
+
+</div>
